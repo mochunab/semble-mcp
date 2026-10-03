@@ -1,5 +1,9 @@
 # semble-mcp
 
+> **Moved:** Active development and the canonical server now live in [mochunab/agent-toolkit — mcp/semble](https://github.com/mochunab/agent-toolkit/tree/main/mcp/semble).
+> Use the [new installation and migration guide](https://github.com/mochunab/agent-toolkit/blob/main/mcp/semble/README.md).
+> This repository preserves the original server for existing installations; future changes belong in Agent Toolkit.
+
 MCP server wrapping [semble_rs](https://github.com/ArcadeLabsInc/semble) for hybrid BM25+semantic code search.
 
 ## Tools
